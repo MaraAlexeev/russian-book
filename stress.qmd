@@ -1,0 +1,99 @@
+# Where does the stress go?
+
+Say **ру́ки** “hands.” Now say **нет руки́** “a hand is missing.” Take away the little accent marks and both forms look exactly the same. A Russian speaker can read either one without hesitation in a sentence. What does that speaker know about the word?
+
+There are two things to learn. One is which endings the noun takes. The other is the path the stress follows as you put those endings on. Plenty of nouns share a path. The puzzle is how to recognize it early.
+
+## Read the accents
+
+The acute mark in рука́ “hand, arm” tells you to stress **а**. Ordinary Russian print usually leaves the mark off. This book keeps **ё**, which carries the stress in the examples here. A one-vowel word such as рук “of hands” needs no mark. The highlighted vowel is a second way to follow the accent.
+
+The **stem** is the part you build on. In рук-а́, ру́к-и and рук-а́м it is рук-. The rest is the **ending**. In рук there is no spoken ending. An accent that usually falls on an ending has to go somewhere else when that ending has no vowel.
+
+## Watch a whole noun change
+
+Here is **рука́** “hand” in twelve short phrases. Read down one column first. Then go across a row. The English wording changes with the situation because Russian cases do more than any one English preposition can express.
+
+| Case | One hand | Several hands |
+|:--|:--|:--|
+| Nominative · subject | Боли́т **рука́**. *My hand hurts.* | Боля́т **ру́ки**. *My hands hurt.* |
+| Genitive · absence | без пра́вой **руки́** *without the right hand* | без помо́щи **рук** *without using your hands* |
+| Dative · toward | к его́ **руке́** *toward his hand* | к его́ **рука́м** *toward his hands* |
+| Accusative · object | Подними́ **ру́ку**. *Raise your hand.* | Подними́ **ру́ки**. *Raise your hands.* |
+| Instrumental · means | одно́й **руко́й** *with one hand* | обе́ими **рука́ми** *with both hands* |
+| Prepositional · location | на **руке́** *on the hand* | на **рука́х** *on the hands* |
+
+In the singular, only the direct object pulls stress back to the stem. In the plural, the first vowel gets stress in ру́ки. The ending gets it in рука́м, рука́ми and рука́х. Once you hear **рука́м**, the last two are good bets.
+
+## A near twin
+
+Now put **зима́** “winter” alongside it. Pay particular attention to the dative row.
+
+| Case | One winter | Winters |
+|:--|:--|:--|
+| Nominative | зима́ | зи́мы |
+| Genitive | зимы́ | зим |
+| Dative | зиме́ | зи́мам |
+| Accusative | зи́му | зи́мы |
+| Instrumental | зимо́й | зи́мами |
+| Prepositional | зиме́ | зи́мах |
+
+The singular columns move in lockstep. Compare **жду зи́му** “I’m waiting for winter” with **подними́ ру́ку** “raise your hand.” Even the plurals begin alike. Then the paths separate.
+
+::: {.specimen}
+[Read each line as one rhythm]{.eyebrow}
+
+**Hands**　рука́м → рука́ми → рука́х\
+**Winters**　зи́мам → зи́мами → зи́мах
+
+The three endings change in parallel. The stress stays on the ending in the first line and on the stem in the second.
+:::
+
+This also explains why a list giving just the dictionary form and the genitive singular can be frustrating. Both nouns stress the ending in those two forms. Neither form reveals the split you just heard.
+
+## Six patterns worth recognizing
+
+Andrey Zaliznyak’s [grammatical dictionary](https://gramdict.ru/declension/symbols/) uses lower-case letters as shorthand. You can ignore the letters on a first reading. Read each row aloud from left to right. The genitive singular lets you hear an ending even when the dictionary form ends in a consonant. The two plural columns tell you whether the plural stays put.
+
+| Pattern and meaning | Name one | Of one | Name several | Dative plural |
+|:--|:--|:--|:--|:--|
+| **a** · book | кни́га | кни́ги | кни́ги | кни́гам |
+| **b** · table | стол | стола́ | столы́ | стола́м |
+| **c** · house | дом | до́ма | дома́ | дома́м |
+| **d** · country | страна́ | страны́ | стра́ны | стра́нам |
+| **e** · piece of news | но́вость | но́вости | но́вости | новостя́м |
+| **f** · lip | губа́ | губы́ | гу́бы | губа́м |
+
+- **a and b** have a steady preference. The book keeps its stressed stem. The table stresses an ending whenever one can carry stress.
+- **c and d** change direction at the plural. The house goes out to the ending. The country comes back to the stem.
+- **e and f** have a split inside the plural. Both start the plural on the stem and move to the ending in forms like the dative. They differ in the singular.
+
+For the plural accusative, ordinary inanimate nouns repeat the nominative. Animate nouns generally repeat the genitive. Compare **ви́жу кни́ги** “I see books” with **ви́жу сестёр** “I see sisters.” That last word comes from сестра́ “sister,” with nominative plural сёстры and genitive plural сестёр.
+
+## The little mark after the letter
+
+The dictionary adds a prime (′) for certain departures from the basic pattern. Here is what it buys you for the two nouns we started with.
+
+| Pattern | Name one | Direct object | Dative plural |
+|:--|:--|:--|:--|
+| d · country | страна́ | страну́ | стра́нам |
+| d′ · winter | зима́ | зи́му | зи́мам |
+| f · lip | губа́ | губу́ | губа́м |
+| f′ · hand | рука́ | ру́ку | рука́м |
+
+In these pairs the prime tells you to pull the accusative singular back onto the stem. Other rare primed patterns can affect the instrumental singular. If you use a dictionary, read the notes after the letter too.
+
+::: {.takeaway}
+[Try a prediction]{.eyebrow}
+
+You hear **страна́** “country” and **по стра́нам** “from country to country.” Say “between countries” using *ме́жду* and the instrumental plural.
+
+<details>
+<summary>Check your answer</summary>
+
+**Ме́жду стра́нами** “between countries.” The ending changes from -ам to -ами. The stress stays on стра́-. Now compare **ме́жду дома́ми** “between houses,” from дом → дома́м → дома́ми.
+
+</details>
+:::
+
+[Try the two full tables together](compare.html?left=рука&right=зима), or continue to [choosing the forms to learn](forms.qmd).

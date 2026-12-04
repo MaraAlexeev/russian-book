@@ -1,0 +1,30 @@
+# Reading guide
+
+## If you are looking up one word
+
+Start with [Gramota](https://gramota.ru/). Look for a table, then read the definitions. Try [про́пуск](https://gramota.ru/meta/propusk) “omission” or “entry pass” and see how the plural changes with the sense.
+
+For a compact description, try [Zaliznyak’s grammatical dictionary](https://gramdict.ru/). Its [key to the stress patterns](https://gramdict.ru/declension/symbols/) is worth bookmarking. A number tells you about the endings. A lower-case letter tells you about stress. A triangle (△) tells you to read a special instruction. In the main study just 53 spellings had that flag, yet they accounted for 15 of the 24 misses.
+
+For example, the letter **a** is perfectly compatible with о́зеро → озёра “lake → lakes.” The stress is on the stem both times. You need the extra note to tell you **which vowel** of the stem to stress in the plural.
+
+## If you are wondering who has studied this
+
+**Can we describe the patterns?** Andrey Zaliznyak did an enormous amount of that work. Chapter 1 of [*From Proto-Slavic Accentuation to Russian*](https://inslav.ru/images/stories/pdf/1985_Zalizniak.pdf#page=19) (1985, in Russian) is unusually rewarding. It separates knowing a pattern from working out which pattern a word belongs to. Look for the discussion of short masculine nouns and meaning. For an English account of how general rules and smaller exceptions fit together, see [Brown, Corbett, Fraser, Hippisley and Timberlake](https://uknowledge.uky.edu/lin_facpub/45/) (1996).
+
+**Why does stress seem to move so often?** [Arto Mustajoki’s frequency study](https://doi.org/10.1080/00806768108600800) asks how often different patterns occur among common words. His tables are an important precedent for counting the words a learner actually meets. [Alexander Piperski’s discussion](https://mccme.ru/free-books/aaz/aaz-2013-3.pdf#page=10) illustrates how different the picture looks when each occurrence in a text counts.
+
+**Which few forms give the game away?** The opening tables in [Ora Matushansky’s 2024 handout](https://www.trees-and-lambdas.info/matushansky/Downloads/DALD2024-A-stress.pdf) show why it helps to line up several forms of nouns ending in -а. Try reading the Russian examples before tackling the analysis. The idea of learning diagnostic forms has a history. This book tests how far a practical selection works across a large ranked sample.
+
+**Why might two speakers disagree?** [Robert Lagerberg (2020)](https://www.ijors.net/issue9_2_2020/articles/lagerberg.html) looks at variation among feminine nouns. For a historical account of why some case forms behave alike, see [Tore Nesset (2016)](https://munin.uit.no/bitstream/10037/10162/2/article.pdf). For the possibility that speakers favor a stress that distinguishes otherwise identical forms, see [Andrei Munteanu (2021)](https://doi.org/10.1017/S0952675721000257).
+
+## Where the examples and counts come from
+
+The explanations, teaching examples and comparisons in this book draw on a study of 10,000 ranked spellings. The [analysis folder](https://github.com/MaraAlexeev/russian-book/tree/main/analysis) gives the scripts, input versions, checks and limitations. The [results chapter](evidence.qmd) explains how the samples differ.
+
+- **Frequency.** O. N. Lyashevskaya and S. A. Sharov, [*Frequency Dictionary of Modern Russian*](https://dict.ruslang.ru/freq.php), 2009, electronic data 2011. The rankings draw on the Russian National Corpus.
+- **Classes and notes.** A. A. Zaliznyak, [*Grammatical Dictionary of Russian*, sixth edition](https://github.com/gramdict/zalizniak-2010), 2010, supplied by Anna Zaliznyak through Gramdict under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The study extracts headwords, labels and flags and summarizes patterns.
+- **Inflected forms.** English Wiktionary contributors, [Russian entries](https://en.wiktionary.org/wiki/Category:Russian_nouns) via [Kaikki](https://kaikki.org/dictionary/Russian/), October 2026 extract. See Tatu Ylonen’s [Wiktextract project](https://github.com/tatuylonen/wiktextract). The selected form tables are adapted by filtering alternatives, normalizing accents and adding English glosses and study notes. The adapted tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The comparison tool links the source entry and revision history for each noun.
+- **A second check.** An older [OpenRussian dictionary export](https://github.com/Badestrand/russian-dictionary), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), provided a comparison. Among 96,899 case positions with matching spelling and a stress to compare, 192 disagreed across 29 nouns. Agreement between dictionaries is useful, though their sources can overlap.
+
+The book uses contemporary standard Russian as its starting point. Meanings are deliberately short, and a displayed form represents one reading. Other senses, older usage, counting expressions and local pronunciations can give you different answers.

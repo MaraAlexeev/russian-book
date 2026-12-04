@@ -1,0 +1,48 @@
+project:
+  type: book
+  resources:
+    - assets/compare.js
+    - assets/nouns.js
+    - assets/mark.js
+book:
+  title: "Russian, One Question at a Time"
+  author: "Mara Alexeev"
+  site-url: https://maraalexeev.github.io/russian-book/
+  repo-url: https://github.com/MaraAlexeev/russian-book
+  repo-actions: [edit, issue]
+  search: true
+  reader-mode: true
+  sidebar:
+    style: docked
+    collapse-level: 2
+  chapters:
+    - index.qmd
+    - part: "Stress in Russian nouns"
+      chapters:
+        - stress.qmd
+        - forms.qmd
+        - oddballs.qmd
+        - evidence.qmd
+    - part: "Practice and references"
+      chapters:
+        - compare.qmd
+        - reading.qmd
+  page-footer:
+    left: "Russian, One Question at a Time · Mara Alexeev"
+    right: "[Book source](https://github.com/MaraAlexeev/russian-book)"
+format:
+  html:
+    theme: cosmo
+    css: assets/book.css
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    anchor-sections: true
+    link-external-newwindow: false
+    include-after-body:
+      text: |
+        <script src="assets/mark.js"></script>
+    grid:
+      body-width: 770px
+      sidebar-width: 265px
+      margin-width: 225px

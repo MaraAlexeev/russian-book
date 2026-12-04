@@ -1,0 +1,49 @@
+# A notebook for the curious {.unnumbered}
+
+::: {.opening}
+For years I’ve been asking Russian speakers how they know where to put the stress when a noun changes case. A familiar answer is “You just have to hear it enough.”
+
+That leaves a wonderful question open. **Which forms do you need to hear?**
+:::
+
+::: {.specimen}
+[Try it aloud]{.eyebrow}
+
+| | Hand | Winter |
+|:--|:--|:--|
+| Name one | рука́ | зима́ |
+| Make it the direct object | ру́ку | зи́му |
+| Name several | ру́ки | зи́мы |
+
+Now say the dative plural. Where do you hear the stress in *рукам* and *зимам*?
+
+<details>
+<summary>Check both forms in sentences</summary>
+
+**По рука́м** бы́ло ви́дно, что он мно́го рабо́тал.\
+*You could tell from his hands that he worked hard.*
+
+Я скуча́ю **по зи́мам** моего́ де́тства.\
+*I miss the winters of my childhood.*
+
+The same preposition takes the dative plural in both sentences. In рука́м the stress moves to the ending. In зи́мам it stays on the first vowel. That one difference lets you predict several more.
+
+</details>
+:::
+
+## What’s in the book
+
+This is a growing collection of questions I investigate and things I make while learning Russian. You can read it as an advanced learner, or as a Russian speaker curious about something you already do by ear. Every worked example gives the English meaning. Say the Russian aloud before reading the explanation.
+
+### The first investigation
+
+1. [Where does the stress go?](stress.qmd) Follow two nouns through all six cases and see the six common patterns.
+2. [Which forms are worth learning?](forms.qmd) Work out what to ask a Russian speaker and what to put on a vocabulary card.
+3. [What makes a noun an oddball?](oddballs.qmd) Try to break the rules with sisters, springs, lakes and half an hour.
+4. [What did 10,000 nouns tell us?](evidence.qmd) Look at the evidence, including the guesses that went badly wrong.
+
+::: {.takeaway}
+[At the worktable]{.eyebrow}
+
+[Compare two nouns](compare.qmd) side by side, hide the accents and check your guesses one case at a time. The [reading guide](reading.qmd) connects the investigation to Russian dictionaries and the people who have studied these patterns.
+:::

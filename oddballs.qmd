@@ -1,0 +1,98 @@
+# What makes a noun an oddball?
+
+A sister and a spring make a good test of any theory of Russian stress.
+
+| English | One | Several | Dative plural | Genitive plural |
+|:--|:--|:--|:--|:--|
+| sister | сестра́ | сёстры | сёстрам | сестёр |
+| spring, the season | весна́ | вёсны | вёснам | вёсен |
+
+Cover the last column. The nouns have moved together at every step. They even share a dictionary stress letter, **d**. Yet when you say **пять сестёр** “five sisters” and **пять вёсен** “five springs,” the stress falls in different places.
+
+Here the dictionary actually tells you which noun needs attention. The entry for “sister” adds a special note about the genitive plural. If you copy just the letter, you lose the very information you need.
+
+I went through all 24 nouns the original method missed. Four quite different things were happening.
+
+## Nine need a separate genitive plural
+
+Read the last two columns as a pair. In the first seven rows stress moves right in the genitive. In the last two it moves left.
+
+| English | Dictionary form | Dative plural | Genitive plural |
+|:--|:--|:--|:--|
+| land, territory | земля́ | зе́млям | земе́ль |
+| family | семья́ | се́мьям | семе́й |
+| sister | сестра́ | сёстрам | сестёр |
+| nurse | медсестра́ | медсёстрам | медсестёр |
+| pig | свинья́ | сви́ньям | свине́й |
+| sheep | овца́ | о́вцам | ове́ц |
+| ring | кольцо́ | ко́льцам | коле́ц |
+| oil, here in different varieties | ма́сло | масла́м | ма́сел |
+| lace, lacework | кру́жево | кружева́м | кру́жев |
+
+**One word can teach you another.** Медсестра́ is short for медици́нская сестра́ “nurse,” literally “medical sister.” Once you know сестёр, you can make a good guess at медсестёр. And since people are animate, you can reuse it in **ви́жу медсестёр** “I see the nurses.”
+
+**A new vowel is worth checking.** Compare ко́льца → коле́ц “rings” with о́кна → о́кон “windows.” Both genitives gain a written vowel. Only one stresses it. When I tried always stressing the last vowel in words that fit a broad spelling test, I repaired seven tables and broke **954**. Checking a small group of genitives worked much better.
+
+[Compare “sister” and “spring” in all six cases](compare.html?left=сестра&right=весна).
+
+## Seven need a fresh start in the plural
+
+Look at **о́зеро** “lake.” In the singular, the stress stays on the first о. In **озёра** “lakes” it moves to the middle of the word. If you hear **к озёрам** “toward the lakes,” you have already heard the answer. Start counting stressed vowels afresh from that plural form.
+
+| English | Name one | Name several | Of several | Dative plural |
+|:--|:--|:--|:--|:--|
+| lake | о́зеро | озёра | озёр | озёрам |
+| banner | зна́мя | знамёна | знамён | знамёнам |
+| citizen | граждани́н | гра́ждане | гра́ждан | гра́жданам |
+| fellow citizen | сограждани́н | согра́ждане | согра́ждан | согра́жданам |
+| ear of grain | ко́лос | коло́сья | коло́сьев | коло́сьям |
+| rim, hoop | о́бод | обо́дья | обо́дьев | обо́дьям |
+| little child, affectionate | ребёночек | де́тки | де́ток | де́ткам |
+
+The “citizen” pair makes the point especially clearly. The ending -ин disappears in the plural. Both plurals stress **гра́ж-**, even though it is the first syllable in one word and the second in the other.
+
+There is a limit. In the everyday pair **ребёнок** “child” → **де́ти** “children,” you get **де́тям** “to children” but **дете́й** “of children” and **с детьми́** “with children.” Learn that little sequence together. The affectionate forms in the last row follow a different path.
+
+## Six grow an extra syllable
+
+Compare **прошло́ полго́да** “half a year has passed” with **в тече́ние полуго́да** “over the course of half a year.” The stressed о in год stays put. A new у appears before it. A computer counting syllables from the left calls this a shift. To the ear, the same part of the word still stands out.
+
+The useful question is what the longer form sounds like. Pay special attention to “half an hour,” where the root vowel itself gains stress.
+
+| English | Short form | Genitive | Dative |
+|:--|:--|:--|:--|
+| half a year | полго́да | полуго́да | полуго́ду |
+| half an hour | полчаса́ | получа́са | получа́су |
+| half a century | полве́ка | полуве́ка | полуве́ку |
+| about fifty, half a hundred | полсо́тни | полусо́тни | полусо́тне |
+| half a million | полмиллио́на | полумиллио́на | полумиллио́ну |
+| half a metre | полме́тра | полуме́тра | полуме́тру |
+
+Some dictionaries build full tables by drawing on the longer word. For conversation, **о́коло получа́са** “about half an hour” is far more useful than memorizing a whole plural table.
+
+## Two need a better question
+
+**Мечта́ “dream, aspiration.”** You can say мечта́ → мечты́ “dreams” → мечта́м “to dreams.” But try asking for the genitive plural. [Gramota’s table](https://gramota.ru/meta/mechta) leaves a gap. One source fills it with мечта́ний, the genitive plural of the related мечта́ние “reverie, daydream.” A speaker might choose a different construction entirely. For example, **у неё мно́го заветны́х жела́ний** means “she has many cherished wishes.”
+
+**Дитя́ “child.”** An extracted table gave the unusual plural дитя́та. For everyday Russian, learn ребёнок → де́ти “child → children.” The grammatical dictionary also marks most of the singular cases of дитя́ as dated. A perfectly filled table can give a learner a very misleading idea of what to say.
+
+## Sometimes you need a sentence
+
+The main test deliberately set aside words with competing tables. Some of the best examples live there.
+
+| What changes? | One reading | Another reading |
+|:--|:--|:--|
+| Meaning of про́пуск | про́пуски в те́ксте · omissions in the text | пропуска́ на заво́д · passes to enter the factory |
+| Meaning of о́браз | худо́жественные о́бразы · artistic images | святы́е образа́ · holy icons |
+| Counting with год “year” | шли го́ды · years went by | пять лет · five years |
+| A special place form of лес “forest” | о ле́се · about the forest | в лесу́ · in the forest |
+
+Even our “sister” has a surprise left. In everyday speech, **я позвони́ла сёстрам** means “I phoned my sisters.” In the saying **всем сестра́м по серьга́м**, literally “earrings for all the sisters,” the old rhyme gives you a different accent. The idea is that everyone gets a share.
+
+::: {.takeaway}
+[What to write down]{.eyebrow}
+
+If one case surprises you, save that case. If the whole plural changes, save a plural phrase. If two speakers seem to disagree, write the sentence down too. The meaning, the generation of the speaker or a familiar expression may explain what you heard.
+:::
+
+[See what happens when these ideas are tested across thousands of nouns](evidence.qmd).

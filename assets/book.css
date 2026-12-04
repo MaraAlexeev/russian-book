@@ -1,0 +1,58 @@
+/* Typography keeps Russian stress legible even with a system fallback font. */
+:root{--ink:#182e39;--pine:#005e58;--paper:#fffefa;--rust:#a23519;--rule:#c7d7d2;--pale:#edf5f0;--serif:Georgia,"PT Serif","Times New Roman",serif;--sans:system-ui,-apple-system,sans-serif}
+body{background:var(--paper);color:var(--ink)}
+main.content{font:1.14rem/1.68 var(--serif);padding-bottom:2rem}
+main h1,.quarto-title h1.title{font:normal clamp(2.25rem,4.3vw,3.45rem)/1.08 var(--serif);letter-spacing:-.034em;color:var(--ink);margin-bottom:1.15rem;text-wrap:balance}
+main h2,main.content h2{font:normal 1.77rem/1.2 var(--serif);letter-spacing:-.017em;color:var(--pine);border:0;margin:2.1rem 0 .8rem;padding:0}
+main h3{font:650 1.12rem/1.4 var(--sans);margin-top:1.4rem}
+main p{margin-bottom:1.04rem}
+main li{margin-bottom:.52rem}
+main a,.sidebar a.active,.nav-page a:hover,.navbar-nav .nav-link.active{color:var(--pine);text-decoration-thickness:1px;text-underline-offset:3px}
+main a:hover{color:var(--rust)}
+.sidebar-title{font:normal 1.44rem/1.18 var(--serif);padding:0 .4rem .5rem 0}
+#quarto-sidebar{background:#f5f5ef;border-right:1px solid #e3e5de}
+#quarto-sidebar .sidebar-item-text{line-height:1.4;padding:.13rem 0}
+.sidebar-item-section>.sidebar-item-container>.sidebar-item-text{font-weight:650}
+.sidebar-item .active,.sidebar nav[role=doc-toc] a.active{color:var(--pine)!important}
+#quarto-margin-sidebar nav a{line-height:1.4}
+.opening{font-size:1.28rem;line-height:1.58}
+.specimen,.takeaway{margin:1.9rem 0;padding:1.2rem 1.45rem;border-left:3px solid var(--pine);background:var(--pale)}
+.specimen{background:#f7f2e7;border-color:var(--rust)}
+.specimen>:last-child,.takeaway>:last-child,details>:last-child{margin-bottom:0}
+.eyebrow{font:700 .77rem/1.4 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--pine)}
+.specimen .eyebrow{color:var(--rust)}
+.ru-word{font-family:var(--serif);font-style:normal;white-space:nowrap}
+.accent{color:var(--rust);font-weight:700}
+details{border-block:1px solid var(--rule);padding:.8rem .1rem;margin:1.2rem 0}
+summary{font:600 .98rem/1.5 var(--sans);color:var(--pine);cursor:pointer}
+details[open] summary{margin-bottom:.85rem}
+.scroll-table{overflow:auto;max-width:100%;margin:1.3rem 0}
+main table.table,main .noun table{width:100%;margin:0;border-collapse:collapse;font:normal .95rem/1.48 var(--sans);color:var(--ink);--bs-table-bg:transparent}
+main table.table th,.noun th{font:650 .82rem/1.4 var(--sans);color:var(--pine);text-align:left}
+main table.table>:not(caption)>*>*,.noun td,.noun th{border:0;border-bottom:1px solid var(--rule);padding:.62rem .52rem;vertical-align:middle}
+main table.table thead tr,.noun thead{background:#e2eee9;border:0}
+main table.table tbody tr:nth-child(even),.noun tbody tr:nth-child(even){background:#f4f6f2}
+main table.table .ru-word,.noun td{font:normal 1.16rem/1.52 var(--serif)}
+main table.table strong .ru-word{font-weight:700}
+main table.table em{display:block;font:italic 1rem/1.38 var(--serif);color:#405260;margin-top:.2rem}
+#worktable{font:normal .98rem/1.5 var(--sans);margin:1.8rem 0}
+.pair,#tables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.pair label{font-weight:650;color:var(--pine)}
+.pair select,#worktable button{display:block;background:var(--paper);border:1px solid #879f99;border-radius:.3rem;color:var(--ink);padding:.45rem}
+.pair select{margin-top:.35rem;width:100%;font:1.1rem var(--serif)}
+.switches{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:1rem 0}
+#worktable button[hidden]{display:none}
+#worktable #practice{background:var(--pine);color:white;padding:.52rem .9rem}
+#progress{font-size:.85rem}
+.noun{min-width:0;overflow:auto;padding:.5rem .6rem .9rem;border:1px solid var(--rule);border-top:3px solid var(--pine);border-radius:.2rem}
+main.content .noun h2{font-size:1.48rem;margin:.4rem .25rem 1rem}
+.noun table{margin-bottom:1rem!important}
+.noun th,.noun td{padding:.5rem .2rem}
+.noun tbody th{font-size:.72rem;font-weight:500}
+.noun p,.noun small{margin:.6rem .25rem}
+#worktable .guess{font:inherit;width:100%;padding:.3rem .12rem;text-align:left;border:0;border-bottom:1px dashed var(--pine);color:var(--pine);background:transparent}
+#worktable .guess:hover,#worktable .guess[aria-pressed=true]{background:var(--pale)}
+:focus-visible{outline:3px solid #b76728!important;outline-offset:2px}
+@media(max-width:760px){#tables,.pair{grid-template-columns:1fr}.pair{gap:.5rem}main.content{font-size:1.08rem}.specimen,.takeaway{padding:1rem}.scroll-table table{min-width:20rem}main .scroll-table table.table>:not(caption)>*>*{padding:.45rem .38rem}}
+@media print{details>*,details:not([open])>*{display:block!important}.scroll-table,.noun{overflow:visible}.specimen,.takeaway,table{break-inside:avoid}.accent{color:inherit;text-decoration:underline}.switches,.pair{display:none}}
+main #a-notebook-for-the-curious>h1{font:650 .83rem/1.5 var(--sans);color:var(--pine);text-transform:uppercase;letter-spacing:.1em}

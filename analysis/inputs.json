@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "ru.gz": "86a781a5685d614efd439e326eed0bf0ad9cda9f67b854f8b6c93212c5345b3e",
+    "zal.zip": "64415d4f154d76a1e819caaeeae61b72282232a208d104c63951ff4a6333d124",
+    "Freq2011.zip": "1ae2950966c34c52355e4d5cb91f1cc715f1d50774af71cdf4319223130c7c6e",
+    "nouns.csv": "c388f9e6dde51932832be8d7e9afdbe9f0acee72fcf70677f0fe25ea61293c84"
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16"
+}

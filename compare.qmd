@@ -1,0 +1,22 @@
+# Compare two nouns
+
+Pick two words. Read **down** a column to hear the cases change. Read **across** a row to hear what happens when one becomes several. The highlighted vowel carries the stress. In practice mode, say the word first, then select it to reveal the accent.
+
+::: {#worktable}
+Loading the comparison table…
+:::
+
+<noscript>The interactive table needs JavaScript. The opening chapter has complete tables for “hand” and “winter” that you can read without it.</noscript>
+
+## Three comparisons to try
+
+- [House and table](compare.html?left=дом&right=стол). Both hide the distinction in the dictionary form. Reveal the genitive singular.
+- [Sister and spring](compare.html?left=сестра&right=весна). Compare the genitive plural, then look at the accusative plural. Only one noun is animate.
+- [Lake and window](compare.html?left=озеро&right=окно). Both plurals have stem stress. Trace the stressed vowel back to the singular in each word.
+
+The tables give one ordinary set of forms per sense. English labels identify the noun. A case can have several English translations depending on the sentence. For examples in context, see [the twelve phrases for “hand”](stress.qmd#watch-a-whole-noun-change).
+
+Adapted from English Wiktionary contributors via Kaikki under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [sources and changes](reading.qmd#where-the-examples-and-counts-come-from).
+
+<script src="assets/nouns.js"></script>
+<script src="assets/compare.js"></script>

@@ -1,0 +1,126 @@
+# What did 10,000 nouns tell us?
+
+The advice to “listen until it sounds right” makes sense when you consider the words a beginner encounters. Among the first 100 nouns in frequency order, 80 qualified for the main test. In **29 of those 80**, the stressed vowel changed position somewhere in the table. Across the full sample it happened in only **671 of 8,430**.
+
+That is roughly one in three at the very top of the list, and one in thirteen overall. The words that teach you your first impressions of Russian are an unusually difficult bunch.
+
+## What went into the count?
+
+I started with the 10,000 most frequent noun spellings in the [Lyashevskaya–Sharov frequency dictionary](https://dict.ruslang.ru/freq.php). Its material spans 1950–2007 and mixes genres. I left out the separate proper-name category and counted е and ё together when matching entries. A spelling can cover several meanings. Each noun gets one vote in the tables below, however often people say it.
+
+For the main test I needed one usable answer in each of the six ordinary cases, singular and plural. That left **8,430** spellings. I set aside 622 with alternatives, 536 with incomplete tables, 188 that decline like adjectives, 91 marked as unchanging and 133 other unusable entries. Some of the omissions, like челове́к “person” → лю́ди “people,” are very common.
+
+I counted the position of the stressed vowel from the left. That is easy to check, but it lumps together different things. Compare the change of stressed vowel in о́зеро → озёра “lake → lakes” with the extra syllable in полго́да → полуго́да “half a year” in the genitive.
+
+## Test one · Can you recognize the pattern by ear?
+
+Imagine you have heard the dictionary form but have no table of spellings. I let a program use that form, gender and approximate frequency to guess the stress letter in [Zaliznyak’s dictionary](https://gramdict.ru/). Then I supplied a few more pronounced forms. The program reads accent marks as a stand-in for hearing them.
+
+For this comparison 8,207 nouns had an unambiguous usable label and matching information. The most revealing group was the **301** in the alternating classes c, d, e, f and their variants.
+
+| What the program knew beyond the headword | Right among 301 | Right among all 8,207 |
+|:--|--:|--:|
+| Nothing more | 102 | 94.2% |
+| Dative plural | 201 | 98.5% |
+| Dative plural and genitive singular | 264 | 99.4% |
+| Those two and nominative plural | 281 | 99.6% |
+| Choose the singular case by word shape, keep both plurals | 282 | 99.6% |
+
+The last row uses the accusative singular for ending-stressed -а/-я words and the genitive singular elsewhere. It gains one correct guess in the alternating group. If you remember just one result, look at the rise from **102 to 282**. Most of the difficult words became recognizable once a few carefully chosen forms were available.
+
+A correct letter can still leave a surprise like сестра́ → сестёр “sister → of sisters.” This is why I ran a second test.
+
+## Test two · Can you put the accents back?
+
+This time imagine a worksheet with every Russian form already written out. All stress marks have disappeared, and every ё is printed as е. You hear the headword, then a few forms of your choice. You pass a noun only if you stress **every remaining form** correctly.
+
+I compared every choice of one, two or three extra forms, 231 combinations in all. I also tried asking for the dative plural first whenever it helped, then choosing the next question by the shape of the noun. The program stopped when its remaining patterns all predicted the same answers.
+
+| Extra accents supplied | All 8,430 | The 671 that move |
+|:--|--:|--:|
+| None, keep the same vowel number¹ | 92.43% | 4.92% |
+| None, guess a pattern | 93.71% | 33.38% |
+| Genitive singular | 96.60% | 59.61% |
+| Nominative plural | 98.07% | 76.15% |
+| Dative plural | 98.55% | 82.41% |
+| Dative plural and genitive singular | 99.34% | 91.95% |
+| Those two and nominative plural | 99.64% | 95.83% |
+| Dative first, then ask as needed | 99.72% | 96.72% |
+
+¹ If the new form is shorter, use its last available vowel.
+
+The flexible method got **8,406 of 8,430** complete tables right. It asked for an average of **1.44 extra forms**, rising to **2.59** for the moving group. The instrumental and prepositional plurals tied the dative plural as single extra forms overall.
+
+Two cautions matter here.
+
+- **Some guesses were lucky.** With just the dative plural, the program got 553 of the 671 moving nouns right. Only 29 of those answers were forced by the patterns it considered. Often it picked the more common of several possibilities.
+- **Each answer you give makes the worksheet shorter.** I repeated the comparison grading the same seven remaining positions every time. Among moving nouns, the score still went from 228 correct with no extra accents to 563 with dative plural and 649 with the three fixed forms.
+
+## What the exceptions added
+
+After reading the mistakes, I changed three things. I let a heard stem-stressed dative plural set the stressed vowel for the whole plural. I asked for the longer genitive singular of the six half expressions. Finally, I asked for 38 selected genitive plurals where the spelling suggested an extra vowel. I reused the answer in a matching accusative plural.
+
+| Changes made in order | Additional answers across the study | Complete tables right |
+|:--|--:|--:|
+| Original flexible method | 0 | 8,406 |
+| Allow the plural its own stress | 0 | 8,413 |
+| Also check the six half expressions | 6 | 8,419 |
+| Also check selected genitive plurals | 44 | 8,426 |
+
+Simply filling in those same 44 answers and changing no other predictions gives 8,409. Four difficulties remain with the revised method. Two are ма́сло → ма́сел “oil → of oils” and кру́жево → кру́жев “lace → of laces.” The other two are the questionable tables for мечта́ “dream” and дитя́ “child.”
+
+<details>
+<summary>Which 38 genitives did I check?</summary>
+
+I looked at the groups with ending stress in the dictionary form, either nouns in -а/-я or the neuter group. I compared the two plural spellings. Drop final ы, и, а or я from the nominative, ignore ь and й, and write ё as е. Can you get the same letters by removing one о or е from the genitive? Skip genitives in -ов, -ев or -ей except the pair -ьи → -ей.
+
+This rough test flagged 19 in each group. It found six original genitive errors in the first group and one in the second. By contrast, among 905 spelling matches in stem-stressed -а/-я nouns there were no original genitive errors. And the test misses я́йца → яи́ц “eggs → of eggs,” where the new vowel is и.
+
+</details>
+
+I also tried the revisions on the 622 entries with alternatives. Using the first usable reading in each position, the score rose from **610 to 617**. These readings can mix senses. The revisions were designed after inspecting errors, so I would want to try them on fresh material before treating that improvement as settled.
+
+## Can the meaning help you guess?
+
+Consider **бык** “bull” and **суп** “soup.” Their plurals sound alike in one respect, быки́ and супы́ both end in a stressed vowel. The singular splits into **быка́** “of a bull” and **су́па** “of soup.” [Zaliznyak suggested](https://inslav.ru/images/stories/pdf/1985_Zalizniak.pdf#page=19) that what certain short nouns mean might help distinguish those two patterns.
+
+I tried a small experiment. A wider headword sample contained 610 one-syllable masculine nouns. I grouped 92 of them by a familiar meaning. Here are the actual dictionary labels.
+
+| Meaning | a · like “book” | b · like “bull” | c · like “soup” | Other |
+|:--|--:|--:|--:|--:|
+| Animals | 9 | 17 | 0 | 2 |
+| Materials and foods | 19 | 2 | 17 | 0 |
+| Body parts | 3 | 8 | 9 | 0 |
+| Relatives | 3 | 0 | 3 | 0 |
+
+If you already know the choice is **b or c**, the animal clue looks wonderful. All 17 are b. But nine more animals follow a, including тигр → ти́гра → ти́гры “tiger → of a tiger → tigers.” And борщ → борща́ → борщи́ “borscht → of borscht → varieties of borscht” is b despite being soup.
+
+Animacy may account for part of the animal result. Among the 509 with suitable complete tables, I looked at nouns whose plural direct object has the same spelling as the genitive, a usual sign of animacy. Of the 25 in b or c, 22 were b. Even after removing the tagged animals, ten of thirteen were b.
+
+Giving the program those hand-picked meaning groups improved its guesses from **400 to 405 of 610**. I chose the groups after seeing examples. This is a clue worth investigating, especially when two patterns are still possible.
+
+## Where to spend your study time
+
+In the wider sample of 9,040 nouns with usable headword information, the program often guessed the wrong letter for short, familiar words. Here are its **error rates** before hearing any extra cases.
+
+| Length | First 1,000 ranks | Remaining ranks |
+|:--|--:|--:|
+| One syllable | 52% | 30% |
+| Two syllables | 21% | 9% |
+| Three or more | 2% | 0.9% |
+
+Word endings help too. All 625 single-label spellings in -ение in that sample followed a. In -ость, 452 of 459 did. One exception is но́вость “piece of news,” with но́вости “news items” but новостя́м in the dative plural. In -ок, by contrast, only 119 of 256 followed a.
+
+::: {.takeaway}
+[My working rule]{.eyebrow}
+
+Spend the extra minute on short words you use constantly. Say a singular and a plural phrase that would sound different under the two likeliest patterns. If the dictionary flags one unusual case, write that case down too.
+:::
+
+## How far can we trust this?
+
+For each prediction based on other words, I divided spellings into five groups and learned from the other four. Words beginning with the same four letters stayed together, which keeps some close relatives together. I tried ten simplified stress patterns. The [analysis code](https://github.com/MaraAlexeev/russian-book/tree/main/analysis) gives the exact rules, data versions and checks.
+
+The dictionaries share traditions. A match tells us how well the rules describe their tables. The worksheet also hands you the spelling, including surprises like друг → друзья́ “friend → friends.” A learner speaking from memory must supply that too.
+
+The next experiment I’d like to see would give learners equal study time with different sets of examples. A week later, ask them for unheard forms in sentences. Score forming the word and placing its stress separately, and allow genuine variants. That would tell us how much of the advantage survives in conversation.

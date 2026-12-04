@@ -1,0 +1,98 @@
+# Which forms are worth learning?
+
+Imagine you can ask a Russian speaker for just one more form of a new noun. You already know its dictionary form and how to pronounce it. Which form would you ask for?
+
+My first choice is usually the **dative plural**. Its ending, -ам or -ям, always gives stress somewhere to land. If you hear the instrumental or prepositional plural first, take it. In the main test those two forms were just as informative overall.
+
+A few carefully chosen forms that let you reconstruct the rest are sometimes called **principal parts**. English speakers use the same idea when they learn *sing, sang, sung*. With Russian nouns, the most useful next form depends on what you already know.
+
+## When the last letter hides the answer
+
+Try three short words. Each has one vowel, so hearing the word in isolation tells you very little. Even the dative plural sounds alike in one important respect.
+
+| Meaning | Dictionary form | Dative plural |
+|:--|:--|:--|
+| table | стол | стола́м |
+| house | дом | дома́м |
+| night | ночь | ноча́м |
+
+All three stress the plural ending. Now ask what happens after **нет** “there is no …,” using just one of the thing. Then ask for the ordinary plural.
+
+| Meaning | After нет · genitive singular | Nominative plural | What you learn |
+|:--|:--|:--|:--|
+| table | нет стола́ | столы́ | Endings take stress in both numbers. |
+| house | нет до́ма | дома́ | Stress moves at the plural. |
+| night | нет но́чи | но́чи | The plural starts on the stem, then shifts in ноча́м. |
+
+For “house,” compare **у до́ма** “by the house” and **дома́ у реки́** “houses by the river.” In ordinary print you see the same four letters, дома. The accent tells you which form you heard. The adverb **до́ма** “at home” sounds like the genitive singular too.
+
+::: {.takeaway}
+[Put it on a card]{.eyebrow}
+
+**Front**　дом · house\
+**Back**　до́ма “of a house” · дома́ “houses” · дома́м “to houses”\
+**Say something new**　за дома́ми “behind the houses”
+
+Each answer has a job. До́ма anchors the singular. Дома́ rules out a plural like но́чи. Дома́м gives you the rhythm of дома́ми and дома́х.
+:::
+
+## When the dictionary form ends in stressed -а or -я
+
+Here the genitive singular often repeats what you already know. Try the **accusative singular** instead. Put the noun into a sentence as the object of an action. Compare the middle column below with the first.
+
+| Meaning | Name one | Direct object | Name several | Dative plural |
+|:--|:--|:--|:--|:--|
+| line, feature | черта́ | черту́ | черты́ | черта́м |
+| country | страна́ | страну́ | стра́ны | стра́нам |
+| winter | зима́ | зи́му | зи́мы | зи́мам |
+| lip | губа́ | губу́ | гу́бы | губа́м |
+| hand | рука́ | ру́ку | ру́ки | рука́м |
+
+Read the table as a series of questions.
+
+1. **Where is the dative plural stress?** If it is on the stem, only “country” and “winter” remain among these examples.
+2. **Does the direct object pull stress back?** Compare **ви́жу страну́** “I see a country” and **по́мню зи́му** “I remember the winter.” That settles the first pair. It also singles out “hand” among the three with ending stress in the dative plural.
+3. **Still torn between “line” and “lip”?** Ask for the nominative plural. Compare **то́нкие черты́** “fine features” and **то́нкие гу́бы** “thin lips.”
+
+For 30 frequent nouns of this general shape, pairing the dative plural with the genitive singular gave 17 correct stress tables. Switching the second question to the accusative singular gave 25. Even a small sample like this makes a practical point. Ask for the form where the answers can differ.
+
+## When the stem already has stress
+
+With nouns like **кни́га** “book,” start by keeping stress on the same vowel. Try it on кни́гу “a book” as an object, кни́ги “books” and кни́гами “with books.” Of 2,442 tested nouns ending in -а or -я with stem stress, just three changed the number of the stressed vowel.
+
+Keep an ear out for **дере́вня** “village” and **до́ля** “share, portion.” Both are common enough to upset that expectation.
+
+| Meaning | Name one | Name several | Dative plural | Instrumental plural |
+|:--|:--|:--|:--|:--|
+| book | кни́га | кни́ги | кни́гам | кни́гами |
+| village | дере́вня | дере́вни | деревня́м | деревня́ми |
+| share | до́ля | до́ли | доля́м | доля́ми |
+
+## What if the ending disappears?
+
+Say **о́кна** “windows” and **к о́кнам** “toward the windows.” Now ask for the genitive plural in **нет о́кон** “there are no windows.” The word gained a vowel between к and н. It kept stress on the first о.
+
+Try the same thing with **кольцо́** “ring.” You get **ко́льца** “rings,” **к ко́льцам** “toward the rings,” then **нет коле́ц** “there are no rings.” This time the new vowel takes stress. Put коле́ц on the card.
+
+::: {.specimen}
+[The short version]{.eyebrow}
+
+Start with the stressed dictionary form. Listen for the **dative plural**. With a consonant at the end of the word, check the **genitive singular**. With stressed -а or -я, try the **accusative singular**. Ask for the **nominative plural** if two possibilities remain. Keep a separate **genitive plural** when its shape or stress surprises you.
+:::
+
+## Try it without the accents
+
+You know **но́вость** “a piece of news,” **но́вости** “news items” and **ра́д новостя́м** “glad about the news” (said by a man). Where would you put the stress on the nouns below?
+
+- де́лится новостями · shares the news
+- говори́т о новостях · talks about the news
+- нет новостей · there is no news
+
+<details>
+<summary>Check all three</summary>
+
+**Де́лится новостя́ми**, **говори́т о новостя́х**, **нет новосте́й**. The nominative plural но́вости keeps the original stress. These three plural cases follow новостя́м instead. Compare ночь “night” → но́чи “nights” → ноча́м, ноча́ми, ноча́х, ноче́й.
+
+</details>
+
+[Compare “window” and “ring”](compare.html?left=окно&right=кольцо) or [investigate the exceptions](oddballs.qmd).

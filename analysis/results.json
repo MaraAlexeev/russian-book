@@ -1,0 +1,114 @@
+{
+  "status": {
+    "Alternatives": 622,
+    "Core": 8430,
+    "Partial table": 536,
+    "No usable table": 133,
+    "Adjectival": 188,
+    "Indeclinable": 91
+  },
+  "letters": {
+    "all": {
+      "n": 8207,
+      "correct": {
+        "head": 7727,
+        "GS": 7961,
+        "NP": 8046,
+        "DP": 8084,
+        "GS+DP": 8156,
+        "AS+DP": 8096,
+        "NP+DP": 8099,
+        "GS+NP+DP": 8173,
+        "byGroup": 8174
+      }
+    },
+    "top1000": {
+      "n": 835,
+      "correct": {
+        "head": 721,
+        "GS": 751,
+        "NP": 776,
+        "DP": 789,
+        "GS+DP": 816,
+        "AS+DP": 799,
+        "NP+DP": 796,
+        "GS+NP+DP": 824,
+        "byGroup": 825
+      }
+    },
+    "non-a": {
+      "n": 815,
+      "correct": {
+        "head": 369,
+        "GS": 571,
+        "NP": 659,
+        "DP": 698,
+        "GS+DP": 770,
+        "AS+DP": 710,
+        "NP+DP": 713,
+        "GS+NP+DP": 787,
+        "byGroup": 788
+      }
+    },
+    "alternating": {
+      "n": 301,
+      "correct": {
+        "head": 102,
+        "GS": 100,
+        "NP": 162,
+        "DP": 201,
+        "GS+DP": 264,
+        "AS+DP": 228,
+        "NP+DP": 216,
+        "GS+NP+DP": 281,
+        "byGroup": 282
+      }
+    },
+    "A-end": {
+      "n": 128,
+      "correct": {
+        "head": 81,
+        "GS": 83,
+        "NP": 108,
+        "DP": 108,
+        "GS+DP": 108,
+        "AS+DP": 109,
+        "NP+DP": 108,
+        "GS+NP+DP": 109,
+        "byGroup": 110
+      }
+    }
+  },
+  "sameTargets": {
+    "all": {
+      "none": 7904,
+      "DP": 8318,
+      "GS+DP": 8386,
+      "GS+NP+DP": 8406,
+      "AS+DP": 8331
+    },
+    "moving": {
+      "none": 228,
+      "DP": 563,
+      "GS+DP": 629,
+      "GS+NP+DP": 649,
+      "AS+DP": 576
+    },
+    "first1000": {
+      "none": 727,
+      "DP": 805,
+      "GS+DP": 829,
+      "GS+NP+DP": 836,
+      "AS+DP": 812
+    }
+  },
+  "comparison": {
+    "any": 8169,
+    "cells": 96899,
+    "diffCells": 192,
+    "ambigCells": 153,
+    "all12": 7913,
+    "all12Match": 7892,
+    "anyDiff": 29
+  }
+}
