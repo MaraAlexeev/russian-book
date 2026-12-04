@@ -17,7 +17,7 @@ Here is **рука́** “hand” in twelve short phrases. Read down one column 
 | Case | One hand | Several hands |
 |:--|:--|:--|
 | Nominative · subject | Боли́т **рука́**. *My hand hurts.* | Боля́т **ру́ки**. *My hands hurt.* |
-| Genitive · absence | без пра́вой **руки́** *without the right hand* | без помо́щи **рук** *without using your hands* |
+| Genitive · absence | без пра́вой **руки́** *without the right hand* | без по́мощи **рук** *without using your hands* |
 | Dative · toward | к его́ **руке́** *toward his hand* | к его́ **рука́м** *toward his hands* |
 | Accusative · object | Подними́ **ру́ку**. *Raise your hand.* | Подними́ **ру́ки**. *Raise your hands.* |
 | Instrumental · means | одно́й **руко́й** *with one hand* | обе́ими **рука́ми** *with both hands* |

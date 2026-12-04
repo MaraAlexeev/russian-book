@@ -15,7 +15,7 @@ window.markStress = function(scope) {
       span.lang='ru';span.className='ru-word';
       const word=m[0], vowels=word.match(/[аеёиоуыэюя]/giu)||[];
       let at=word.search(/[ё]|[аеёиоуыэюя]\u0301/iu);
-      if(at<0 && vowels.length===1 && (word.length>2 || scope.id==='tables' || n.parentElement.closest('.noun td')))at=word.search(/[аеёиоуыэюя]/iu);
+      if(at<0 && vowels.length===1 && ((word.length>2 && !/^(без|что|для|под|над|при)$/iu.test(word)) || scope.id==='tables' || n.parentElement.closest('.noun td')))at=word.search(/[аеёиоуыэюя]/iu);
       if(at>=0) {
         const size=word[at+1]==='\u0301'?2:1;
         const v=document.createElement('span');v.className='accent';v.textContent=word.slice(at,at+size);
